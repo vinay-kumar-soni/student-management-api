@@ -143,20 +143,6 @@ spring.datasource.password=YOUR_PASSWORD
 
 ---
 
-## 📷 Screenshots
-
-Create a `screenshots` folder and add:
-
-* Create Student
-* Get All Students
-* Get Student By ID
-* Update Student
-* Delete Student
-* Validation Error
-* Student Not Found Error
-
----
-
 ## 👨‍💻 Author
 
 **Vinay Kumar Soni**
